@@ -1,0 +1,33 @@
+"identifier": "AIM BOT",
+      "name": "FFTH“AIM DRAG",
+      "author": "xorhan_bp25",
+      "version": "1.0.0",
+      "summary": "make by @IOS BORHAN",
+      "description": " Tele @IOS BORHAN",
+      "category": "Game",
+      "tags": [
+        "Game",
+        "FX4 PANEL"
+      ],
+      "publishedAt": "2026-09-15T07:15:00Z",
+      "download": "packages/ffth.3105",
+      "sha256": "84521b60eac7621739f15ab0d54e0eb5012b6eefb9ee9cf8b9e4d1099f3976e3",
+      "size": 11115,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": true,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "xbp255"
+    },
+    {
